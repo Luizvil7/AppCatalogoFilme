@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#BFF2DA"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="167dp">
+
+        <EditText
+            android:id="@+id/editNomeFilme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="272dp"
+            android:ems="10"
+            android:inputType="text"
+            android:textAlignment="viewStart"
+            android:textColorLink="#000000"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.497"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtNomeFilme" />
+
+        <TextView
+            android:id="@+id/txtNomeFilme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="92dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtFilme" />
+
+        <TextView
+            android:id="@+id/txtDica"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="364dp"
+            android:text="Insira o nome do filme"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtFilme" />
+
+        <TextView
+            android:id="@+id/txtFilme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Catálogo de Filmes"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.498"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imgPipoca" />
+
+        <ImageView
+            android:id="@+id/imgPipoca"
+            android:layout_width="200px"
+            android:layout_height="200px"
+            android:layout_marginTop="32dp"
+            android:src="@drawable/pipoca_icon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Button
+            android:id="@+id/btnPesquisar"
+            android:layout_width="119dp"
+            android:layout_height="60dp"
+            android:background="#D93A3A"
+            android:backgroundTint="#EB4F4F"
+            android:text="Pesquisar"
+            android:textColorLink="#DC0E0E"
+            app:cornerRadius="5px"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/editNomeFilme"
+            app:layout_constraintVertical_bias="0.212" />
+
+        <Button
+            android:id="@+id/btnLimparCampo"
+            android:layout_width="80dp"
+            android:layout_height="30dp"
+            android:layout_marginBottom="16dp"
+            android:background="#D93A3A"
+            android:backgroundTint="#EB4F4F"
+            android:text="Limpar campo"
+            android:textColorLink="#DC0E0E"
+            android:textSize="20px"
+            app:cornerRadius="5px"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.954"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <ImageView
+            android:id="@+id/imgFilmeIcon"
+            android:layout_width="121dp"
+            android:layout_height="201dp"
+            android:layout_marginTop="120dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtFilme"
+            app:srcCompat="@null" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
